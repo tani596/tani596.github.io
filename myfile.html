@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tanishq Gupta • Black Panther Themed Portfolio</title>
+  <style>
+    :root{
+      --bg1:#000000; --ink:#e0e0e0; --purple:#7a1fa2; --silver:#b0bec5; --card:#111; --shadow:0 10px 30px rgba(0,0,0,.8);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{font-family:Segoe UI,Roboto,Helvetica,Arial,sans-serif; background:linear-gradient(180deg,#000,#111); color:var(--ink);}
+    .container{max-width:1000px;margin:0 auto;padding:20px;position:relative;z-index:1}
+
+    body::before{
+      content:"";
+      position:fixed;top:0;left:0;width:100%;height:100%;
+      background:radial-gradient(circle at center,#1a1a1a 0%,#000 100%);
+      opacity:0.3;z-index:0;
+    }
+
+    header{position:sticky;top:0;background:rgba(0,0,0,.85);border-bottom:1px solid #222;z-index:2}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{font-weight:800;color:var(--purple)}
+    nav a{margin-left:12px;padding:8px 12px;border-radius:999px;color:var(--purple)}
+
+    .hero{padding:60px 0;text-align:center}
+    .hero h1{font-size:clamp(28px,4vw,44px);margin:0;color:var(--purple)}
+    .hero p{margin-top:10px;font-size:16px;opacity:.9}
+
+    .card{background:var(--card);border-radius:12px;box-shadow:var(--shadow);padding:18px;border:1px solid #333;margin-top:20px}
+    .about-list{margin:12px 0 0;padding-left:18px;text-align:left}
+    .about-list li{margin:8px 0;font-weight:600}
+
+    .panther-symbol{
+      width:120px;height:120px;margin:20px auto;
+    }
+    .panther-symbol svg{width:100%;height:100%}
+
+    footer{text-align:center;padding:28px 0;opacity:.85;color:var(--purple)}
+    .muted{opacity:.7;font-size:14px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Tanishq Gupta</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="panther-symbol">
+        <!-- Inline Black Panther inspired mask symbol -->
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="32" cy="32" r="30" stroke="var(--purple)" stroke-width="3" fill="none"/>
+          <path d="M16 24 L24 20 L32 16 L40 20 L48 24 L44 40 L20 40 Z" fill="var(--purple)" opacity="0.9"/>
+          <circle cx="24" cy="28" r="3" fill="var(--silver)"/>
+          <circle cx="40" cy="28" r="3" fill="var(--silver)"/>
+          <path d="M24 44 Q32 50 40 44" stroke="var(--silver)" stroke-width="2" fill="none"/>
+        </svg>
+      </div>
+      <h1>Hi — I'm Tanishq Gupta</h1>
+      <p>Welcome to my Black Panther themed portfolio website.</p>
+    </section>
+
+    <section class="card" id="about">
+      <h3>About Me</h3>
+      <ul class="about-list">
+        <li>1. I am CSE student in Amity</li>
+        <li>2. Interested in living life not dying early</li>
+        <li>3. I am int in CSE</li>
+        <li>4. A dreamer</li>
+        <li>5. Wanna be entrepreneur</li>
+      </ul>
+    </section>
+
+    <section class="card" id="contact">
+      <h3>Contact</h3>
+      <p class="muted">This portfolio contains no external links. Add your contact details directly here in the code.</p>
+    </section>
+
+    <footer>
+      <p>Made with 🐾 by Tanishq — CSE Student at Amity</p>
+    </footer>
+  </main>
+</body>
+</html>
